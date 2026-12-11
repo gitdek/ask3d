@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: gitdek/invariant
-          ref: 950fefa691b5cd683b1f82391566fc141f6e0cbc
+          ref: f3a79699cf9a8a8570e5fb57cd57f186576d50f4
           path: .invariant-gate
           persist-credentials: false
 
